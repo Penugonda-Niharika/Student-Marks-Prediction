@@ -1,0 +1,60 @@
+{
+  "rows_after_cleaning": 6606,
+  "model_comparison_cv": {
+    "Linear": {
+      "r2_mean": 0.7355,
+      "r2_std": 0.0669
+    },
+    "Ridge (alpha=1.0)": {
+      "r2_mean": 0.7355,
+      "r2_std": 0.0669
+    },
+    "Lasso (alpha=0.01)": {
+      "r2_mean": 0.7355,
+      "r2_std": 0.0669
+    }
+  },
+  "feature_experiments_cv": {
+    "All 19 columns": {
+      "r2_mean": 0.7355,
+      "r2_std": 0.0669
+    },
+    "Drop School_Type, Gender": {
+      "r2_mean": 0.7356,
+      "r2_std": 0.0669
+    },
+    "Drop School_Type, Gender, Sleep_Hours": {
+      "r2_mean": 0.7357,
+      "r2_std": 0.0668
+    },
+    "Drop 2 + Hours x Attendance": {
+      "r2_mean": 0.7357,
+      "r2_std": 0.0668
+    }
+  },
+  "holdout_final_model": {
+    "r2": 0.826,
+    "mae": 0.411,
+    "rmse": 1.519,
+    "within_1_mark_pct": 98.9,
+    "within_2_marks_pct": 99.6
+  },
+  "final_features": [
+    "Hours_Studied",
+    "Attendance",
+    "Parental_Involvement",
+    "Access_to_Resources",
+    "Extracurricular_Activities",
+    "Previous_Scores",
+    "Motivation_Level",
+    "Internet_Access",
+    "Tutoring_Sessions",
+    "Family_Income",
+    "Teacher_Quality",
+    "Peer_Influence",
+    "Physical_Activity",
+    "Learning_Disabilities",
+    "Parental_Education_Level",
+    "Distance_from_Home"
+  ]
+}

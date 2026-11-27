@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Data (download it yourself, see data/README.md)
+data/raw/*.csv
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
